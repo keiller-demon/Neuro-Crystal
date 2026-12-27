@@ -1,0 +1,12 @@
+numpy
+playwright
+mss
+Pillow
+rapidocr-onnxruntime
+keyboard
+pydirectinput
+pyttsx3
+sounddevice
+soundcard
+vosk
+pystray
